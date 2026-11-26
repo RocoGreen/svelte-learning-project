@@ -22,7 +22,6 @@
 <style>
     header {
         display: flex;
-        padding: 5px;
         column-gap: 10px;
     }
 
