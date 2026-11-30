@@ -24,7 +24,7 @@
 <style>
     aside {
         flex: none;
-        overflow: scroll;
+        overflow: auto;
 
         width: 250px;
         background-color: #efeff1;

@@ -50,16 +50,22 @@
 		list-style: none;
 	}
 
+	:global(hr) {
+		margin: 0;
+	}
+
+	:global(figure) {
+		margin: 0;
+	}
+
 	#layout {
 		display: flex;
 		flex-direction: column;
 		height: 100%;
-		min-height: 0;
 	}
 
 	#layout-left-navigation-and-current-page {
 		display: flex;
-		height: 100%;
 		min-height: 0;
 	}
 </style>

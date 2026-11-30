@@ -7,9 +7,11 @@
 
 
 <header>
-    <a href={resolve("/streamer_view")}>
-        <img src={godot_icon} alt="Streamer Avatar" width="50" height="50"/>
-    </a>
+    <figure>
+        <a href={resolve("/streamer_view")}>
+            <img src={godot_icon} alt="Streamer Avatar" width="50" height="50"/>
+        </a>
+    </figure>
     
     <div id="streamer-view-page-header-top-and-bottom-content">
         <StreamerViewPageHeaderTopContent/>

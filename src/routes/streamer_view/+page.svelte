@@ -1,4 +1,5 @@
 <script>
+	import StreamerViewPageRightAside from './../../lib/components/streamer_view_page/right_aside/StreamerViewPageRightAside.svelte';
 	import StreamerViewPageStreamerGoalsSection from './../../lib/components/streamer_view_page/streamer_goals_section/StreamerViewPageStreamerGoalsSection.svelte';
 	import StreamerViewPageAboutStreamerSection from './../../lib/components/streamer_view_page/about_streamer_section/StreamerViewPageAboutStreamerSection.svelte';
     import test_video from '$lib/assets/test_video.mp4';
@@ -7,7 +8,7 @@
 
 
 <main>
-    <div>
+    <div id="streamer-view-page-main-content">
         <video src={test_video} autoplay loop controls></video>
 
         <div id="streamer-view-page-below-video-content">
@@ -20,21 +21,25 @@
             </div>
         </div>
     </div>
+    
+    <StreamerViewPageRightAside/>
 </main>
 
 
 <style>
     main {
-        overflow: auto;
-
         display: flex;
 
         background-color: #f7f7f8;
-
     }
 
     video {
         width: 100%;
+    }
+
+    #streamer-view-page-main-content {
+        overflow: auto;
+        scrollbar-width: none;
     }
 
     #streamer-view-page-below-video-content {
